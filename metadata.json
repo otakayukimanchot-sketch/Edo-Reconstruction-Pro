@@ -1,0 +1,5 @@
+{
+  "name": "Edo Castle Architect AI",
+  "description": "A specialized AI for generating historically accurate 3D/CG reconstructions of the Edo Castle Kan'ei era main keep.",
+  "requestFramePermissions": []
+}
